@@ -1,0 +1,19 @@
+# Dossiers de compilation (NE JAMAIS ENVOYER SUR GITHUB)
+build/
+install/
+log/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fichiers temporaires d'éditeur
+*.swp
+*~
+.vscode/
+.idea/
+
+# Fichiers système
+.DS_Store

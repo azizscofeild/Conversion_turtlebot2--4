@@ -1,0 +1,10 @@
+build/
+install/
+log/
+
+*.log
+*.bag
+*.db
+
+.vscode/
+.idea/
